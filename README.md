@@ -18,5 +18,9 @@
 
 2\. \*\*Course:\*\* COMP 120
 
-3\. \*\*College Name:\*\* \[Your College Name]
+3\. \*\*College Name:\*\* \[Centinela college]
+
+
+
+Project status: In progress.
 
